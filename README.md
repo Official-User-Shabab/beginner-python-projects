@@ -26,10 +26,10 @@ Use the checkboxes to track completed topics.
 
 ## 1. Python Basics
 
-- [ ] Basic syntax, comments and indentation
-- [ ] Variables and naming conventions
-- [ ] Data types
-- [ ] Strings
+- [x] Basic syntax, comments and indentation
+- [x] Variables and naming conventions
+- [x] Data types
+- [x] Strings
 - [ ] Operators and expressions
 - [ ] Conditional statements
 - [ ] Loops (for and while)
